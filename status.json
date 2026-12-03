@@ -2,28 +2,30 @@
  "camera_online": true,
  "kpi": {
   "present": 11,
-  "removed": 5,
+  "removed": 8,
   "illegal": 0,
-  "moved": 2,
-  "damaged": 1
+  "moved": 1,
+  "damaged": 3
  },
  "counts": {
-  "book": 1,
   "card game box": 3,
-  "cardboard box": 7
+  "cardboard box": 7,
+  "package": 1
  },
  "totals": {
   "in": {
-   "card game box": 11,
-   "cardboard box": 18,
-   "package": 1,
-   "book": 2
+   "card game box": 12,
+   "cardboard box": 23,
+   "package": 2,
+   "book": 2,
+   "can": 1
   },
   "out": {
-   "cardboard box": 12,
+   "cardboard box": 16,
    "card game box": 5,
-   "package": 2,
-   "book": 2
+   "package": 4,
+   "book": 3,
+   "can": 1
   }
  },
  "recent": [
@@ -34,7 +36,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "16:56:27"
+   "seen": "16:57:02"
   },
   {
    "name": "cardboard box #118",
@@ -43,79 +45,16 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "16:56:27"
+   "seen": "16:57:02"
   },
   {
-   "name": "card game box #119",
-   "label": "card game box",
+   "name": "package #119",
+   "label": "package",
    "kind": "product",
    "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "16:56:27"
-  },
-  {
-   "name": "cardboard box #122",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "16:56:27"
-  },
-  {
-   "name": "cardboard box #124",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "16:56:27"
-  },
-  {
-   "name": "card game box #137",
-   "label": "card game box",
-   "kind": "product",
-   "status": "MOVED",
    "condition": "Damaged",
    "text": [],
-   "seen": "16:56:27"
-  },
-  {
-   "name": "cardboard box #138",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "16:56:27"
-  },
-  {
-   "name": "card game box #141",
-   "label": "card game box",
-   "kind": "product",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "16:56:27"
-  },
-  {
-   "name": "book #116",
-   "label": "book",
-   "kind": "product",
-   "status": "MOVED",
-   "condition": "Proper",
-   "text": [],
-   "seen": "16:56:27"
-  },
-  {
-   "name": "cardboard box #123",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "16:56:27"
+   "seen": "16:57:02"
   },
   {
    "name": "cardboard box #121",
@@ -124,7 +63,70 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "16:56:26"
+   "seen": "16:57:02"
+  },
+  {
+   "name": "cardboard box #123",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "16:57:02"
+  },
+  {
+   "name": "cardboard box #124",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "16:57:02"
+  },
+  {
+   "name": "card game box #137",
+   "label": "card game box",
+   "kind": "product",
+   "status": "MOVED",
+   "condition": "Damaged",
+   "text": [],
+   "seen": "16:57:02"
+  },
+  {
+   "name": "cardboard box #138",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Damaged",
+   "text": [],
+   "seen": "16:57:02"
+  },
+  {
+   "name": "card game box #141",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "16:57:02"
+  },
+  {
+   "name": "card game box #143",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "16:57:02"
+  },
+  {
+   "name": "cardboard box #146",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "16:57:02"
   },
   {
    "name": "cardboard box #125",
@@ -133,16 +135,25 @@
    "status": "REMOVED",
    "condition": "Proper",
    "text": [],
-   "seen": "16:56:21"
+   "seen": "16:56:59"
   },
   {
-   "name": "cardboard box #120",
-   "label": "cardboard box",
-   "kind": "logistics",
+   "name": "package #145",
+   "label": "package",
+   "kind": "product",
    "status": "REMOVED",
    "condition": "Proper",
    "text": [],
-   "seen": "16:56:08"
+   "seen": "16:56:42"
+  },
+  {
+   "name": "package #122",
+   "label": "package",
+   "kind": "product",
+   "status": "REMOVED",
+   "condition": "Proper",
+   "text": [],
+   "seen": "16:56:42"
   },
   {
    "name": "cardboard box #136",
@@ -151,17 +162,8 @@
    "status": "REMOVED",
    "condition": "Proper",
    "text": [],
-   "seen": "16:56:05"
-  },
-  {
-   "name": "cardboard box #126",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "REMOVED",
-   "condition": "Proper",
-   "text": [],
-   "seen": "16:56:04"
+   "seen": "16:56:42"
   }
  ],
- "updated_at": "2026-12-03T11:26:27+00:00"
+ "updated_at": "2026-12-03T11:27:03+00:00"
 }
