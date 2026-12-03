@@ -1,16 +1,134 @@
 {
- "camera_online": false,
+ "camera_online": true,
  "kpi": {
-  "present": 0,
+  "present": 12,
   "removed": 0,
   "moved": 0,
-  "damaged": 0
+  "damaged": 6
  },
- "counts": {},
+ "counts": {
+  "card game box": 3,
+  "cardboard box": 8,
+  "book": 1
+ },
  "totals": {
-  "in": {},
-  "out": {}
+  "in": {
+   "card game box": 3,
+   "cardboard box": 10
+  },
+  "out": {
+   "cardboard box": 1
+  }
  },
- "recent": [],
- "updated_at": "2026-12-03T10:48:19+00:00"
+ "recent": [
+  {
+   "name": "card game box #1",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "16:18:54"
+  },
+  {
+   "name": "card game box #2",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "16:18:54"
+  },
+  {
+   "name": "card game box #3",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "16:18:54"
+  },
+  {
+   "name": "cardboard box #4",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Damaged",
+   "text": [],
+   "seen": "16:18:54"
+  },
+  {
+   "name": "cardboard box #5",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "16:18:54"
+  },
+  {
+   "name": "cardboard box #6",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Damaged",
+   "text": [],
+   "seen": "16:18:54"
+  },
+  {
+   "name": "cardboard box #7",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Damaged",
+   "text": [],
+   "seen": "16:18:54"
+  },
+  {
+   "name": "cardboard box #8",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Damaged",
+   "text": [],
+   "seen": "16:18:54"
+  },
+  {
+   "name": "cardboard box #9",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Damaged",
+   "text": [],
+   "seen": "16:18:54"
+  },
+  {
+   "name": "cardboard box #10",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "16:18:54"
+  },
+  {
+   "name": "book #11",
+   "label": "book",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "16:18:54"
+  },
+  {
+   "name": "cardboard box #13",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Damaged",
+   "text": [],
+   "seen": "16:18:53"
+  }
+ ],
+ "updated_at": "2026-12-03T10:48:54+00:00"
 }
