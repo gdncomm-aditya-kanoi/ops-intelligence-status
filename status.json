@@ -1,30 +1,16 @@
 {
- "camera_online": true,
+ "camera_online": false,
  "kpi": {
-  "present": 1,
+  "present": 0,
   "removed": 0,
   "moved": 0,
   "damaged": 0
  },
- "counts": {
-  "card game box": 1
- },
+ "counts": {},
  "totals": {
-  "in": {
-   "card game box": 1
-  },
+  "in": {},
   "out": {}
  },
- "recent": [
-  {
-   "name": "card game box #1",
-   "label": "card game box",
-   "kind": "product",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "14:20:27"
-  }
- ],
- "updated_at": "2026-11-26T08:50:27+00:00"
+ "recent": [],
+ "updated_at": "2026-12-03T10:48:19+00:00"
 }
