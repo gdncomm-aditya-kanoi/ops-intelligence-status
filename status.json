@@ -8,17 +8,17 @@
   "damaged": 0
  },
  "counts": {
-  "cardboard box": 6,
-  "card game box": 8
+  "cardboard box": 7,
+  "card game box": 7
  },
  "totals": {
   "in": {
    "cardboard box": 20,
-   "card game box": 17
+   "card game box": 19
   },
   "out": {
    "cardboard box": 13,
-   "card game box": 10
+   "card game box": 12
   }
  },
  "recent": [
@@ -29,16 +29,16 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:45:14"
+   "seen": "15:45:49"
   },
   {
-   "name": "card game box #18",
-   "label": "card game box",
-   "kind": "product",
+   "name": "cardboard box #18",
+   "label": "cardboard box",
+   "kind": "logistics",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:45:14"
+   "seen": "15:45:49"
   },
   {
    "name": "cardboard box #19",
@@ -47,7 +47,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:45:14"
+   "seen": "15:45:49"
   },
   {
    "name": "card game box #20",
@@ -56,7 +56,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:45:14"
+   "seen": "15:45:49"
   },
   {
    "name": "card game box #21",
@@ -65,7 +65,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:45:14"
+   "seen": "15:45:49"
   },
   {
    "name": "cardboard box #22",
@@ -74,61 +74,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:45:14"
-  },
-  {
-   "name": "cardboard box #24",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "15:45:14"
-  },
-  {
-   "name": "card game box #25",
-   "label": "card game box",
-   "kind": "product",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "15:45:14"
-  },
-  {
-   "name": "card game box #26",
-   "label": "card game box",
-   "kind": "product",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "15:45:14"
-  },
-  {
-   "name": "cardboard box #27",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "15:45:14"
-  },
-  {
-   "name": "card game box #28",
-   "label": "card game box",
-   "kind": "product",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "15:45:14"
-  },
-  {
-   "name": "cardboard box #29",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "15:45:14"
+   "seen": "15:45:49"
   },
   {
    "name": "card game box #23",
@@ -137,7 +83,61 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:45:14"
+   "seen": "15:45:49"
+  },
+  {
+   "name": "cardboard box #24",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "15:45:49"
+  },
+  {
+   "name": "card game box #25",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "15:45:49"
+  },
+  {
+   "name": "card game box #26",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "15:45:49"
+  },
+  {
+   "name": "cardboard box #27",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "15:45:49"
+  },
+  {
+   "name": "card game box #28",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "15:45:49"
+  },
+  {
+   "name": "cardboard box #29",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "15:45:49"
   },
   {
    "name": "card game box #32",
@@ -146,8 +146,8 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:45:14"
+   "seen": "15:45:48"
   }
  ],
- "updated_at": "2026-12-04T10:15:15+00:00"
+ "updated_at": "2026-12-04T10:15:49+00:00"
 }
