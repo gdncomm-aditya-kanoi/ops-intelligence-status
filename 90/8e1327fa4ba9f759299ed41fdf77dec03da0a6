@@ -1,0 +1,19 @@
+status.json
+  s_6ddc31f3c255c3::t_8037458f64da2d 7-8,16,21,32,41,50,59,68,77-86,95,102,104,113,122,131,140,149,161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "908e1327fa4ba9f759299ed41fdf77dec03da0a6",
+  "prompts": {},
+  "sessions": {
+    "s_6ddc31f3c255c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "55973795-1282-4468-bf89-fbe7ba8cdf01",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
