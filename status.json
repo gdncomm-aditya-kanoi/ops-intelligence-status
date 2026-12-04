@@ -13,141 +13,138 @@
  },
  "totals": {
   "in": {
-   "cardboard box": 20,
-   "card game box": 43
+   "cardboard box": 6,
+   "card game box": 8
   },
-  "out": {
-   "cardboard box": 13,
-   "card game box": 36
-  }
+  "out": {}
  },
  "recent": [
   {
-   "name": "cardboard box #17",
+   "name": "cardboard box #34",
    "label": "cardboard box",
    "kind": "logistics",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:49:19"
+   "seen": "15:49:54"
   },
   {
-   "name": "card game box #18",
+   "name": "card game box #35",
    "label": "card game box",
    "kind": "product",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:49:19"
+   "seen": "15:49:54"
   },
   {
-   "name": "cardboard box #19",
+   "name": "card game box #36",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "15:49:54"
+  },
+  {
+   "name": "card game box #38",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "15:49:54"
+  },
+  {
+   "name": "cardboard box #39",
    "label": "cardboard box",
    "kind": "logistics",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:49:19"
+   "seen": "15:49:54"
   },
   {
-   "name": "card game box #20",
-   "label": "card game box",
-   "kind": "product",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "15:49:19"
-  },
-  {
-   "name": "card game box #21",
-   "label": "card game box",
-   "kind": "product",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "15:49:19"
-  },
-  {
-   "name": "cardboard box #22",
+   "name": "cardboard box #40",
    "label": "cardboard box",
    "kind": "logistics",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:49:19"
+   "seen": "15:49:54"
   },
   {
-   "name": "card game box #23",
+   "name": "card game box #41",
    "label": "card game box",
    "kind": "product",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:49:19"
+   "seen": "15:49:54"
   },
   {
-   "name": "cardboard box #24",
+   "name": "card game box #42",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "15:49:54"
+  },
+  {
+   "name": "cardboard box #43",
    "label": "cardboard box",
    "kind": "logistics",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:49:19"
+   "seen": "15:49:54"
   },
   {
-   "name": "card game box #25",
+   "name": "card game box #44",
    "label": "card game box",
    "kind": "product",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:49:19"
+   "seen": "15:49:54"
   },
   {
-   "name": "card game box #26",
-   "label": "card game box",
-   "kind": "product",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "15:49:19"
-  },
-  {
-   "name": "cardboard box #27",
+   "name": "cardboard box #45",
    "label": "cardboard box",
    "kind": "logistics",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:49:19"
+   "seen": "15:49:54"
   },
   {
-   "name": "card game box #28",
+   "name": "card game box #46",
    "label": "card game box",
    "kind": "product",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:49:19"
+   "seen": "15:49:54"
   },
   {
-   "name": "cardboard box #29",
+   "name": "cardboard box #37",
    "label": "cardboard box",
    "kind": "logistics",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:49:19"
+   "seen": "15:49:54"
   },
   {
-   "name": "card game box #32",
+   "name": "card game box #47",
    "label": "card game box",
    "kind": "product",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:49:19"
+   "seen": "15:49:54"
   }
  ],
- "updated_at": "2026-12-04T10:19:19+00:00"
+ "updated_at": "2026-12-04T10:19:55+00:00"
 }
