@@ -1,17 +1,125 @@
 {
- "camera_online": false,
+ "camera_online": true,
  "kpi": {
-  "present": 0,
-  "removed": 0,
+  "present": 10,
+  "removed": 1,
   "illegal": 0,
   "moved": 0,
   "damaged": 0
  },
- "counts": {},
- "totals": {
-  "in": {},
-  "out": {}
+ "counts": {
+  "cardboard box": 6,
+  "card game box": 4
  },
- "recent": [],
- "updated_at": "2026-12-04T09:14:10+00:00"
+ "totals": {
+  "in": {
+   "cardboard box": 7,
+   "card game box": 4
+  },
+  "out": {
+   "card game box": 1
+  }
+ },
+ "recent": [
+  {
+   "name": "cardboard box #1",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:44:45"
+  },
+  {
+   "name": "cardboard box #2",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:44:45"
+  },
+  {
+   "name": "card game box #3",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:44:45"
+  },
+  {
+   "name": "cardboard box #4",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:44:45"
+  },
+  {
+   "name": "card game box #5",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:44:45"
+  },
+  {
+   "name": "card game box #6",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:44:45"
+  },
+  {
+   "name": "cardboard box #7",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:44:45"
+  },
+  {
+   "name": "cardboard box #8",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:44:45"
+  },
+  {
+   "name": "card game box #9",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:44:45"
+  },
+  {
+   "name": "cardboard box #12",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:44:45"
+  },
+  {
+   "name": "card game box #11",
+   "label": "card game box",
+   "kind": "product",
+   "status": "REMOVED",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:44:19"
+  }
+ ],
+ "updated_at": "2026-12-04T09:14:45+00:00"
 }
