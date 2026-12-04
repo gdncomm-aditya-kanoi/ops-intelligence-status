@@ -8,8 +8,8 @@
   "damaged": 0
  },
  "counts": {
-  "cardboard box": 7,
-  "card game box": 7
+  "cardboard box": 6,
+  "card game box": 8
  },
  "totals": {
   "in": {
@@ -26,16 +26,16 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:52:49"
+   "seen": "15:53:24"
   },
   {
-   "name": "cardboard box #64",
-   "label": "cardboard box",
-   "kind": "logistics",
+   "name": "card game box #64",
+   "label": "card game box",
+   "kind": "product",
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:52:49"
+   "seen": "15:53:24"
   },
   {
    "name": "card game box #65",
@@ -44,7 +44,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:52:49"
+   "seen": "15:53:24"
   },
   {
    "name": "card game box #67",
@@ -53,7 +53,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:52:49"
+   "seen": "15:53:24"
   },
   {
    "name": "cardboard box #68",
@@ -62,7 +62,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:52:49"
+   "seen": "15:53:24"
   },
   {
    "name": "card game box #69",
@@ -71,7 +71,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:52:49"
+   "seen": "15:53:24"
   },
   {
    "name": "cardboard box #70",
@@ -80,7 +80,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:52:49"
+   "seen": "15:53:24"
   },
   {
    "name": "cardboard box #71",
@@ -89,7 +89,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:52:49"
+   "seen": "15:53:24"
   },
   {
    "name": "card game box #72",
@@ -98,7 +98,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:52:49"
+   "seen": "15:53:24"
   },
   {
    "name": "card game box #73",
@@ -107,7 +107,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:52:49"
+   "seen": "15:53:24"
   },
   {
    "name": "card game box #74",
@@ -116,25 +116,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:52:49"
-  },
-  {
-   "name": "card game box #76",
-   "label": "card game box",
-   "kind": "product",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "15:52:49"
-  },
-  {
-   "name": "cardboard box #66",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "15:52:49"
+   "seen": "15:53:24"
   },
   {
    "name": "cardboard box #75",
@@ -143,8 +125,26 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:52:49"
+   "seen": "15:53:24"
+  },
+  {
+   "name": "card game box #76",
+   "label": "card game box",
+   "kind": "product",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "15:53:24"
+  },
+  {
+   "name": "cardboard box #66",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "15:53:24"
   }
  ],
- "updated_at": "2026-12-04T10:22:49+00:00"
+ "updated_at": "2026-12-04T10:23:24+00:00"
 }
