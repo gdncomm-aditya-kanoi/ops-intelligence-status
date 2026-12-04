@@ -1,24 +1,24 @@
 {
  "camera_online": true,
  "kpi": {
-  "present": 13,
-  "removed": 4,
-  "illegal": 0,
-  "moved": 0,
+  "present": 12,
+  "removed": 7,
+  "illegal": 1,
+  "moved": 3,
   "damaged": 1
  },
  "counts": {
-  "cardboard box": 8,
-  "card game box": 5
+  "card game box": 5,
+  "cardboard box": 7
  },
  "totals": {
   "in": {
-   "cardboard box": 12,
-   "card game box": 11
+   "cardboard box": 19,
+   "card game box": 14
   },
   "out": {
-   "card game box": 5,
-   "cardboard box": 5
+   "card game box": 8,
+   "cardboard box": 13
   }
  },
  "recent": [
@@ -29,16 +29,16 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:31:48"
+   "seen": "14:32:23"
   },
   {
    "name": "card game box #56",
    "label": "card game box",
    "kind": "product",
-   "status": "PRESENT",
+   "status": "MOVED",
    "condition": "Damaged",
    "text": [],
-   "seen": "14:31:48"
+   "seen": "14:32:23"
   },
   {
    "name": "cardboard box #57",
@@ -47,7 +47,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:31:48"
+   "seen": "14:32:23"
   },
   {
    "name": "card game box #60",
@@ -56,7 +56,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:31:48"
+   "seen": "14:32:23"
   },
   {
    "name": "cardboard box #61",
@@ -65,7 +65,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:31:48"
+   "seen": "14:32:23"
   },
   {
    "name": "cardboard box #62",
@@ -74,16 +74,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:31:48"
-  },
-  {
-   "name": "cardboard box #65",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "14:31:48"
+   "seen": "14:32:23"
   },
   {
    "name": "card game box #69",
@@ -92,16 +83,16 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:31:48"
+   "seen": "14:32:23"
   },
   {
    "name": "cardboard box #70",
    "label": "cardboard box",
    "kind": "logistics",
-   "status": "PRESENT",
+   "status": "MOVED",
    "condition": "Proper",
    "text": [],
-   "seen": "14:31:48"
+   "seen": "14:32:23"
   },
   {
    "name": "card game box #71",
@@ -110,7 +101,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:31:48"
+   "seen": "14:32:23"
   },
   {
    "name": "card game box #75",
@@ -119,44 +110,53 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:31:48"
-  },
-  {
-   "name": "cardboard box #82",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "14:31:48"
-  },
-  {
-   "name": "cardboard box #80",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "14:31:47"
+   "seen": "14:32:23"
   },
   {
    "name": "cardboard box #76",
    "label": "cardboard box",
    "kind": "logistics",
+   "status": "MOVED",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:32:23"
+  },
+  {
+   "name": "cardboard box #84",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:32:23"
+  },
+  {
+   "name": "cardboard box #83",
+   "label": "cardboard box",
+   "kind": "logistics",
    "status": "REMOVED",
    "condition": "Proper",
    "text": [],
-   "seen": "14:31:42"
+   "seen": "14:32:03"
   },
   {
-   "name": "cardboard box #59",
+   "name": "cardboard box #82",
    "label": "cardboard box",
    "kind": "logistics",
    "status": "REMOVED",
    "condition": "Damaged",
    "text": [],
-   "seen": "14:31:37"
+   "seen": "14:32:00"
+  },
+  {
+   "name": "cardboard box #65",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "REMOVED",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:32:00"
   }
  ],
- "updated_at": "2026-12-04T09:01:48+00:00"
+ "updated_at": "2026-12-04T09:02:23+00:00"
 }
