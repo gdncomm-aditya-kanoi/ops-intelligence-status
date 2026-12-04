@@ -13,11 +13,12 @@
  },
  "totals": {
   "in": {
-   "cardboard box": 7,
-   "card game box": 10
+   "cardboard box": 9,
+   "card game box": 11
   },
   "out": {
-   "card game box": 6
+   "card game box": 7,
+   "cardboard box": 2
   }
  },
  "recent": [
@@ -28,7 +29,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:47:40"
+   "seen": "14:48:15"
   },
   {
    "name": "cardboard box #2",
@@ -37,7 +38,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:47:40"
+   "seen": "14:48:15"
   },
   {
    "name": "card game box #3",
@@ -46,7 +47,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:47:40"
+   "seen": "14:48:15"
   },
   {
    "name": "cardboard box #4",
@@ -55,7 +56,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:47:40"
+   "seen": "14:48:15"
   },
   {
    "name": "card game box #5",
@@ -64,7 +65,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:47:40"
+   "seen": "14:48:15"
   },
   {
    "name": "card game box #6",
@@ -73,7 +74,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:47:40"
+   "seen": "14:48:15"
   },
   {
    "name": "cardboard box #7",
@@ -82,7 +83,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:47:40"
+   "seen": "14:48:15"
   },
   {
    "name": "cardboard box #8",
@@ -91,7 +92,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:47:40"
+   "seen": "14:48:15"
   },
   {
    "name": "card game box #9",
@@ -100,16 +101,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:47:40"
-  },
-  {
-   "name": "cardboard box #12",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "14:47:40"
+   "seen": "14:48:15"
   },
   {
    "name": "card game box #11",
@@ -118,8 +110,17 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:47:38"
+   "seen": "14:48:15"
+  },
+  {
+   "name": "cardboard box #12",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "14:48:15"
   }
  ],
- "updated_at": "2026-12-04T09:17:40+00:00"
+ "updated_at": "2026-12-04T09:18:15+00:00"
 }
