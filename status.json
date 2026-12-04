@@ -14,10 +14,10 @@
  "totals": {
   "in": {
    "cardboard box": 7,
-   "card game box": 4
+   "card game box": 5
   },
   "out": {
-   "card game box": 1
+   "card game box": 2
   }
  },
  "recent": [
@@ -28,7 +28,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:45:20"
+   "seen": "14:45:55"
   },
   {
    "name": "cardboard box #2",
@@ -37,7 +37,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:45:20"
+   "seen": "14:45:55"
   },
   {
    "name": "card game box #3",
@@ -46,7 +46,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:45:20"
+   "seen": "14:45:55"
   },
   {
    "name": "cardboard box #4",
@@ -55,7 +55,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:45:20"
+   "seen": "14:45:55"
   },
   {
    "name": "card game box #5",
@@ -64,7 +64,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:45:20"
+   "seen": "14:45:55"
   },
   {
    "name": "card game box #6",
@@ -73,7 +73,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:45:20"
+   "seen": "14:45:55"
   },
   {
    "name": "cardboard box #7",
@@ -82,7 +82,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:45:20"
+   "seen": "14:45:55"
   },
   {
    "name": "cardboard box #8",
@@ -91,7 +91,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:45:20"
+   "seen": "14:45:55"
   },
   {
    "name": "card game box #9",
@@ -100,7 +100,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:45:20"
+   "seen": "14:45:55"
   },
   {
    "name": "cardboard box #12",
@@ -109,7 +109,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "14:45:20"
+   "seen": "14:45:55"
   },
   {
    "name": "card game box #11",
@@ -118,8 +118,8 @@
    "status": "REMOVED",
    "condition": "Proper",
    "text": [],
-   "seen": "14:44:19"
+   "seen": "14:45:45"
   }
  ],
- "updated_at": "2026-12-04T09:15:20+00:00"
+ "updated_at": "2026-12-04T09:15:55+00:00"
 }
