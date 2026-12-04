@@ -1,0 +1,19 @@
+status.json
+  s_6ddc31f3c255c3::t_5fe6b4ab47ce5e 4-5,11,16,20,31,40,49,58,67,76,85,94,103,112,121,130,139,145,148,151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "05c424bed842f55e9e3010a94a62fd35a5d1901b",
+  "prompts": {},
+  "sessions": {
+    "s_6ddc31f3c255c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "55973795-1282-4468-bf89-fbe7ba8cdf01",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
