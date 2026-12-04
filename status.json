@@ -5,7 +5,7 @@
   "removed": 0,
   "illegal": 0,
   "moved": 0,
-  "damaged": 1
+  "damaged": 0
  },
  "counts": {
   "cardboard box": 6,
@@ -26,7 +26,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:33:18"
+   "seen": "15:33:53"
   },
   {
    "name": "card game box #2",
@@ -35,7 +35,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:33:18"
+   "seen": "15:33:53"
   },
   {
    "name": "cardboard box #3",
@@ -44,7 +44,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:33:18"
+   "seen": "15:33:53"
   },
   {
    "name": "cardboard box #4",
@@ -53,16 +53,16 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:33:18"
+   "seen": "15:33:53"
   },
   {
    "name": "card game box #5",
    "label": "card game box",
    "kind": "product",
    "status": "PRESENT",
-   "condition": "Damaged",
+   "condition": "Proper",
    "text": [],
-   "seen": "15:33:18"
+   "seen": "15:33:53"
   },
   {
    "name": "card game box #6",
@@ -71,7 +71,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:33:18"
+   "seen": "15:33:53"
   },
   {
    "name": "cardboard box #9",
@@ -80,7 +80,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:33:18"
+   "seen": "15:33:53"
   },
   {
    "name": "cardboard box #10",
@@ -89,16 +89,7 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:33:18"
-  },
-  {
-   "name": "cardboard box #12",
-   "label": "cardboard box",
-   "kind": "logistics",
-   "status": "PRESENT",
-   "condition": "Proper",
-   "text": [],
-   "seen": "15:33:18"
+   "seen": "15:33:53"
   },
   {
    "name": "card game box #13",
@@ -107,8 +98,17 @@
    "status": "PRESENT",
    "condition": "Proper",
    "text": [],
-   "seen": "15:33:18"
+   "seen": "15:33:53"
+  },
+  {
+   "name": "cardboard box #12",
+   "label": "cardboard box",
+   "kind": "logistics",
+   "status": "PRESENT",
+   "condition": "Proper",
+   "text": [],
+   "seen": "15:33:53"
   }
  ],
- "updated_at": "2026-12-04T10:03:18+00:00"
+ "updated_at": "2026-12-04T10:03:53+00:00"
 }
